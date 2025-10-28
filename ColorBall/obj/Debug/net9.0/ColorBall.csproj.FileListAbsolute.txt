@@ -1,0 +1,14 @@
+/Users/longbui/Downloads/antra/c#/oopC#/ColorBall/bin/Debug/net9.0/ColorBall
+/Users/longbui/Downloads/antra/c#/oopC#/ColorBall/bin/Debug/net9.0/ColorBall.deps.json
+/Users/longbui/Downloads/antra/c#/oopC#/ColorBall/bin/Debug/net9.0/ColorBall.runtimeconfig.json
+/Users/longbui/Downloads/antra/c#/oopC#/ColorBall/bin/Debug/net9.0/ColorBall.dll
+/Users/longbui/Downloads/antra/c#/oopC#/ColorBall/bin/Debug/net9.0/ColorBall.pdb
+/Users/longbui/Downloads/antra/c#/oopC#/ColorBall/obj/Debug/net9.0/ColorBall.GeneratedMSBuildEditorConfig.editorconfig
+/Users/longbui/Downloads/antra/c#/oopC#/ColorBall/obj/Debug/net9.0/ColorBall.AssemblyInfoInputs.cache
+/Users/longbui/Downloads/antra/c#/oopC#/ColorBall/obj/Debug/net9.0/ColorBall.AssemblyInfo.cs
+/Users/longbui/Downloads/antra/c#/oopC#/ColorBall/obj/Debug/net9.0/ColorBall.csproj.CoreCompileInputs.cache
+/Users/longbui/Downloads/antra/c#/oopC#/ColorBall/obj/Debug/net9.0/ColorBall.dll
+/Users/longbui/Downloads/antra/c#/oopC#/ColorBall/obj/Debug/net9.0/refint/ColorBall.dll
+/Users/longbui/Downloads/antra/c#/oopC#/ColorBall/obj/Debug/net9.0/ColorBall.pdb
+/Users/longbui/Downloads/antra/c#/oopC#/ColorBall/obj/Debug/net9.0/ColorBall.genruntimeconfig.cache
+/Users/longbui/Downloads/antra/c#/oopC#/ColorBall/obj/Debug/net9.0/ref/ColorBall.dll

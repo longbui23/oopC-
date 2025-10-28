@@ -1,0 +1,14 @@
+/Users/longbui/Downloads/antra/c#/oopC#/Fibonnaci/bin/Debug/net9.0/Fibonnaci
+/Users/longbui/Downloads/antra/c#/oopC#/Fibonnaci/bin/Debug/net9.0/Fibonnaci.deps.json
+/Users/longbui/Downloads/antra/c#/oopC#/Fibonnaci/bin/Debug/net9.0/Fibonnaci.runtimeconfig.json
+/Users/longbui/Downloads/antra/c#/oopC#/Fibonnaci/bin/Debug/net9.0/Fibonnaci.dll
+/Users/longbui/Downloads/antra/c#/oopC#/Fibonnaci/bin/Debug/net9.0/Fibonnaci.pdb
+/Users/longbui/Downloads/antra/c#/oopC#/Fibonnaci/obj/Debug/net9.0/Fibonnaci.GeneratedMSBuildEditorConfig.editorconfig
+/Users/longbui/Downloads/antra/c#/oopC#/Fibonnaci/obj/Debug/net9.0/Fibonnaci.AssemblyInfoInputs.cache
+/Users/longbui/Downloads/antra/c#/oopC#/Fibonnaci/obj/Debug/net9.0/Fibonnaci.AssemblyInfo.cs
+/Users/longbui/Downloads/antra/c#/oopC#/Fibonnaci/obj/Debug/net9.0/Fibonnaci.csproj.CoreCompileInputs.cache
+/Users/longbui/Downloads/antra/c#/oopC#/Fibonnaci/obj/Debug/net9.0/Fibonnaci.dll
+/Users/longbui/Downloads/antra/c#/oopC#/Fibonnaci/obj/Debug/net9.0/refint/Fibonnaci.dll
+/Users/longbui/Downloads/antra/c#/oopC#/Fibonnaci/obj/Debug/net9.0/Fibonnaci.pdb
+/Users/longbui/Downloads/antra/c#/oopC#/Fibonnaci/obj/Debug/net9.0/Fibonnaci.genruntimeconfig.cache
+/Users/longbui/Downloads/antra/c#/oopC#/Fibonnaci/obj/Debug/net9.0/ref/Fibonnaci.dll

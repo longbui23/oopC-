@@ -1,0 +1,14 @@
+/Users/longbui/Downloads/antra/c#/oopC#/StudentService/obj/Debug/net9.0/StudentService.GeneratedMSBuildEditorConfig.editorconfig
+/Users/longbui/Downloads/antra/c#/oopC#/StudentService/obj/Debug/net9.0/StudentService.AssemblyInfoInputs.cache
+/Users/longbui/Downloads/antra/c#/oopC#/StudentService/obj/Debug/net9.0/StudentService.AssemblyInfo.cs
+/Users/longbui/Downloads/antra/c#/oopC#/StudentService/obj/Debug/net9.0/StudentService.csproj.CoreCompileInputs.cache
+/Users/longbui/Downloads/antra/c#/oopC#/StudentService/bin/Debug/net9.0/StudentService
+/Users/longbui/Downloads/antra/c#/oopC#/StudentService/bin/Debug/net9.0/StudentService.deps.json
+/Users/longbui/Downloads/antra/c#/oopC#/StudentService/bin/Debug/net9.0/StudentService.runtimeconfig.json
+/Users/longbui/Downloads/antra/c#/oopC#/StudentService/bin/Debug/net9.0/StudentService.dll
+/Users/longbui/Downloads/antra/c#/oopC#/StudentService/bin/Debug/net9.0/StudentService.pdb
+/Users/longbui/Downloads/antra/c#/oopC#/StudentService/obj/Debug/net9.0/StudentService.dll
+/Users/longbui/Downloads/antra/c#/oopC#/StudentService/obj/Debug/net9.0/refint/StudentService.dll
+/Users/longbui/Downloads/antra/c#/oopC#/StudentService/obj/Debug/net9.0/StudentService.pdb
+/Users/longbui/Downloads/antra/c#/oopC#/StudentService/obj/Debug/net9.0/StudentService.genruntimeconfig.cache
+/Users/longbui/Downloads/antra/c#/oopC#/StudentService/obj/Debug/net9.0/ref/StudentService.dll

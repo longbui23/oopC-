@@ -1,0 +1,14 @@
+/Users/longbui/Downloads/antra/c#/oopC#/ReverseNumber/bin/Debug/net9.0/ReverseNumber
+/Users/longbui/Downloads/antra/c#/oopC#/ReverseNumber/bin/Debug/net9.0/ReverseNumber.deps.json
+/Users/longbui/Downloads/antra/c#/oopC#/ReverseNumber/bin/Debug/net9.0/ReverseNumber.runtimeconfig.json
+/Users/longbui/Downloads/antra/c#/oopC#/ReverseNumber/bin/Debug/net9.0/ReverseNumber.dll
+/Users/longbui/Downloads/antra/c#/oopC#/ReverseNumber/bin/Debug/net9.0/ReverseNumber.pdb
+/Users/longbui/Downloads/antra/c#/oopC#/ReverseNumber/obj/Debug/net9.0/ReverseNumber.GeneratedMSBuildEditorConfig.editorconfig
+/Users/longbui/Downloads/antra/c#/oopC#/ReverseNumber/obj/Debug/net9.0/ReverseNumber.AssemblyInfoInputs.cache
+/Users/longbui/Downloads/antra/c#/oopC#/ReverseNumber/obj/Debug/net9.0/ReverseNumber.AssemblyInfo.cs
+/Users/longbui/Downloads/antra/c#/oopC#/ReverseNumber/obj/Debug/net9.0/ReverseNumber.csproj.CoreCompileInputs.cache
+/Users/longbui/Downloads/antra/c#/oopC#/ReverseNumber/obj/Debug/net9.0/ReverseNumber.dll
+/Users/longbui/Downloads/antra/c#/oopC#/ReverseNumber/obj/Debug/net9.0/refint/ReverseNumber.dll
+/Users/longbui/Downloads/antra/c#/oopC#/ReverseNumber/obj/Debug/net9.0/ReverseNumber.pdb
+/Users/longbui/Downloads/antra/c#/oopC#/ReverseNumber/obj/Debug/net9.0/ReverseNumber.genruntimeconfig.cache
+/Users/longbui/Downloads/antra/c#/oopC#/ReverseNumber/obj/Debug/net9.0/ref/ReverseNumber.dll
